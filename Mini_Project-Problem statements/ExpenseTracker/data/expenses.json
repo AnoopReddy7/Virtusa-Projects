@@ -1,0 +1,20 @@
+[
+    {
+        "date": "2026-04-26",
+        "category": "food",
+        "amount": 200.0,
+        "description": ""
+    },
+    {
+        "date": "2026-04-26",
+        "category": "food",
+        "amount": 200.0,
+        "description": ""
+    },
+    {
+        "date": "2026-04-26",
+        "category": "travel",
+        "amount": 400.0,
+        "description": "trip to warangal"
+    }
+]
